@@ -1,12 +1,17 @@
 {
-  "min_version": "3.0",
+  "min_version": "4.2",
+  "latest_version": "4.2",
+  "update_url": "",
+  "update_download_url": "",
+  "update_sha256": "",
+  "update_message": "최신 버전으로 업데이트한 뒤 다시 실행해 주세요.",
   "app_enabled": true,
-  "app_title": "BNUE S.S.A.업무_v3",
+  "app_title": "BNUE S.S.A.업무_v4",
   "disabled_message": "보안 점검으로 인해 현재 프로그램 사용이 일시 중단되었습니다.",
   "target_url_encrypted": "",
   "notice": {
     "enabled": false,
-    "id": "2026-12-18-01",
+    "id": "2026-12-20-01",
     "title": "업무 자료 열람 안내",
     "body": "안내 내용을 이곳에 입력합니다.",
     "require_confirm": false
